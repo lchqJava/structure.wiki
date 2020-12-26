@@ -14,7 +14,7 @@ structure 必须为正常的spring-boot 项目spring-boot项目中的依赖不�
         <dependencies>
             <!-- 定义 structure 版本依赖  -->
             <dependency>
-                <groupId>org.structured.boot</groupId>
+                <groupId>cn.structured.boot</groupId>
                 <artifactId>structure-dependencies</artifactId>
                 <version>1.1.0.RELEASE</version>
                 <type>pom</type>
